@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Baseer Ahmed Tahir</h1>
-  <h3>BSCS Student | Associate Software Engineer Candidate | Java • C++ • Python • Full-Stack  </h3>
+  <h3>Computer Science Graduate | AI & Full-Stack Software Engineering | Python • TypeScript • Java  </h3>
   <p>
     <em>Building reliable, scalable software with clean architecture and solid CS fundamentals.</em>
   </p>
@@ -21,12 +21,11 @@
 
 ## 🎓 About Me
 
-I am a **BSCS student at COMSATS University Islamabad (Lahore Campus)** with hands-on experience in **Java, SQL, full-stack development, database design, and AI/ML projects**.
+I am a **Computer Science graduate of COMSATS University Islamabad (Lahore Campus)** with hands-on experience in **Java, SQL, full-stack development, database design, and AI/ML projects**.
 
 My focus is on writing **clean, maintainable code** with strong foundations in **OOP, DBMS, data structures, and problem solving**.
 
-I actively build real-world projects beyond coursework and am seeking opportunities as an:
-- **Associate Software Engineer** — contributing to reliable, scalable, and maintainable financial technology software
+I build practical AI and full-stack applications and am open to software engineering roles, AI integration projects, and business automation collaborations.
 
 ---
 
@@ -44,10 +43,11 @@ I actively build real-world projects beyond coursework and am seeking opportunit
 | Project | Area | Highlights |
 |:--|:--|:--|
 | [**NSM Swimming Academy**](https://github.com/BaseerAhmedTahir/NSM-Swimming-Academy) · [live](https://nsm-swimming-academy.vercel.app) | Full-Stack / TypeScript | A multi-branch academy platform: Express + Prisma REST API, Next.js admin panel, and an Expo mobile app — with role-based access, payments, scheduling, and reporting. |
-| [**Urdu News Bias Detection**](https://github.com/BaseerAhmedTahir/Urdu-NEWS-Bias-Detection) | NLP / Machine Learning (FYP) | An NLP system that detects editorial bias in Urdu news using tokenization, feature extraction, and classifiers like **SVM** and **Naive Bayes**. |
-| [**RAG Chat with Citations**](https://github.com/BaseerAhmedTahir/rag-chat-with-citations) | Generative AI / RAG | Chat with documents where every claim cites its exact source (file + page), backed by an evaluation harness measuring recall@k, MRR, and faithfulness. |
+| [**Urdu News Bias Detection**](https://github.com/BaseerAhmedTahir/Urdu-NEWS-Bias-Detection) | NLP / Machine Learning (FYP) | An NLP system that detects editorial bias in Urdu news using TF-IDF, LaBSE embeddings, Logistic Regression and SHAP explanations. |
+| [**RAG Chat with Citations**](https://github.com/BaseerAhmedTahir/rag-chat-with-citations) | Generative AI / RAG | Chat with documents using retrieved passages and source citations (file + page), backed by an evaluation harness measuring recall@k, MRR, and faithfulness. |
 | [**LivestockPro**](https://github.com/BaseerAhmedTahir/Livestock_Management) · [live](https://livestock-management.vercel.app) | Full-Stack / Supabase | Farm management with QR-code animal identification, health tracking, and financial analytics — React, Supabase, and React Query. |
 | [**Gupshup**](https://github.com/BaseerAhmedTahir/Gupshup) · [live](https://gupshup-seven.vercel.app) | Real-Time / Full-Stack | A real-time chat app with group chats, file uploads, and typing indicators, built on React and Supabase. |
+| [**TextGenius**](https://github.com/BaseerAhmedTahir/TextGenius) | On-device AI | Chrome extension for summarization, rewriting and translation using Chrome built-in AI APIs. |
 | [**FarmTrackr**](https://github.com/BaseerAhmedTahir/FarmTrackr) | Mobile / Flutter | A Flutter app for tracking farm livestock, operations, and investments. |
 
 ---
